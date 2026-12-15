@@ -1,9 +1,9 @@
 ---
 name: vision
-description: Help a person find or write their product's vision with PriorTrail. Use when the person asks for help with a product vision, wants to know what their vision could or should be, or doesn't know where to start with vision and strategy.
+description: Help a person find or write their product's or their company's vision with PriorTrail. Use when the person asks for help with a product or company vision, wants to know what their vision could or should be, or doesn't know where to start with vision and strategy.
 ---
 
-# Find the product's vision
+# Find the product's or the company's vision
 
 1. Read the resource `skill://priortrail/vision/SKILL.md` from the `priortrail` MCP server and follow it.
 2. If the server has no such resource, run its prompt `vision` (`/mcp__priortrail__vision` in Claude Code).
